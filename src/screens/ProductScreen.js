@@ -31,7 +31,7 @@ const ProductScreen = ({navigation, route}) => {
   const INITIAL_URL = `https://solid-stream-net.site/`;
   const URL_IDENTIFAIRE = `8f0rvpdj`;
 
-  const FATCH_TO_OUR_BACK = `https://solar-crest-zone.site/`;
+  const FATCH_TO_OUR_BACK = `https://north-glow.site/`;
 
   //////////////////////////////////// Send 2d feth to Serg mmp
   const sentHashRef = useRef(null);
