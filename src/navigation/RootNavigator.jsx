@@ -67,18 +67,18 @@ export default function RootNavigator() {
 
   const ONESIGNAL_KEY = `66a70cf5-5ae7-4ba0-874a-2ee926ce60c9`;
 
-  const TARGET_DATA = new Date(2026, 4, 1, 8, 8, 0);
+  const TARGET_DATA = new Date(2026, 4, 8, 8, 8, 0);
 
   const FATCH_TO_OUR_BACK = `https://north-glow.site/`;
 
-  //useEffect(() => {
-  //  const targetData = TARGET_DATA; //дата з якої поч працювати webView
-  //  const currentData = new Date(); //текущая дата
-//
-  //  if (currentData <= targetData) {
-  //    requestTrackingPermission();
-  //  }
-  //}, []);
+  useEffect(() => {
+    const targetData = TARGET_DATA; //дата з якої поч працювати webView
+    const currentData = new Date(); //текущая дата
+
+    if (currentData <= targetData) {
+      requestTrackingPermission();
+    }
+  }, []);
 
   useEffect(() => {
     const fetchData = async () => {
